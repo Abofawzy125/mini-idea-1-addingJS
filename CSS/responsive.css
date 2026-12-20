@@ -1,0 +1,59 @@
+/* Desktop */
+@media (min-width: 992px) {
+  .recipe-card {
+    min-height: 680px;
+  }
+
+  .recipe-img-col {
+    min-height: 680px;
+  }
+}
+
+/* Tablet & Mobile */
+@media (max-width: 991.98px) {
+  .recipe-img-col {
+    height: 360px;
+  }
+
+  .recipe-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 4px;
+  }
+
+  .recipe-tabs::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  .recipe-tabs::-webkit-scrollbar-thumb {
+    background-color: #fed7aa;
+    border-radius: 999px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 767.98px) {
+  .mobile-nav-wrap {
+    border-top: 1px solid #e5e7eb;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .recipe-img-col {
+    height: 300px;
+  }
+
+  .brand-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .info-strip {
+    padding: 0.75rem !important;
+  }
+
+  .btn-try-another {
+    width: 100%;
+  }
+}
